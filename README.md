@@ -25,12 +25,9 @@
 <p align="left">I'm Muhammad Abu Bakar from Pakistan.<br>I'm a <b>Computer Science Undergraduate</b> at the University of Lahore, currently working at <b>Spantik Capital.</b> </p> 
 
 * 🇵🇰 I'm a Computer Science Student based in **Pakistan**.
-* 🎓 Currently studying at **The University of Lahore**.
+* 🎓 Currently studying **CS** at **The University of Lahore**.
 * 👨‍💻 Focused on **System Designs**.
-* 💼 Working at **Spantik Capital**.
-* 👯 I’m looking to collaborate on **Open Source Projects**
-* 🧩 Hobbies: Coding and watching Anime
-
+* 💼 Looking for **Jobs**
 ###
 
 <h2 align="left">💻 Tech Stack</h2>
@@ -73,18 +70,6 @@
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/hackerrank/default.svg" width="60" height="40" alt="hackerrank logo" />
 </a>
 
-<a href="https://gitlab.com/AbuBakar2006" target="_blank">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gitlab/default.svg" width="60" height="40" alt="gitlab logo" />
-</a>
-
-<a href="https://www.instagram.com/abubakar_asif.2006/" target="_blank">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-</a>
-
 <a href="mailto:mabubakarasif2006@gmail.com" target="_blank">
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="60" height="40" alt="gmail logo" />
-</a>
-
-<a href="https://wa.me/923295880225" target="_blank">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="60" height="40" alt="whatsapp logo" />
 </a>
