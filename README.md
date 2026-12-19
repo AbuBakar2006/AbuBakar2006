@@ -6,9 +6,9 @@
 <br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: Python, C++, JavaScript, TypeScript, React, HTML, CSS, PHP, Flask, MySQL, OpenCV, YOLO, Twilio, Git, GitHub, Vercel"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats (sample data): 420 commits, 12 prs, 5 issues, 18 stars, 40 repos"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Top languages (sample data): Python 46%, JavaScript 22%, PHP 14%, C++ 10%, Other 8%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 335 commits, 155 prs, 0 issues, 19 stars, 20 repos"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Top languages: PHP 23%, Python 22%, Jupyter Notebook 16%, C++ 10%, Other 29%"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="930 contributions in the past year (sample data). Current streak 1 days, longest streak 30 days (Jun 29, 2026 - Jul 28, 2026)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="651 contributions in the past year. Current streak 1 days, longest streak 5 days (Jul 7, 2026 - Jul 11, 2026)."></picture>
 <br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
 <br>
