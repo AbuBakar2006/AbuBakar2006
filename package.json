@@ -1,0 +1,16 @@
+{
+  "name": "abubakar2006-profile",
+  "version": "1.0.0",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "preview": "npx --yes http-server -p 8080 profile"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

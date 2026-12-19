@@ -1,0 +1,229 @@
+{
+  "_how_to_edit": [
+    "This is the only file you need to edit. Push it and the workflow redraws every card.",
+    "username: your GitHub login. name: lines of the big pixel name in the header (letters A-Z and spaces).",
+    "role and location: the two lines under your name.",
+    "about: newest first. Each item becomes one commit line: message + date label.",
+    "stack: up to 16 tools, 8 per row. icon = a simple-icons slug (see simpleicons.org). If it is not found, a line icon is drawn.",
+    "projects: each one is its own clickable card, shown two per row. tags: 2 or 3 short words.",
+    "links: the small buttons at the bottom. icon works like in stack.",
+    "colors: card colours for light and dark mode. squares go from empty to full."
+  ],
+  "username": "AbuBakar2006",
+  "name": [
+    "MUHAMMAD",
+    "ABU BAKAR"
+  ],
+  "role": "Software Developer building AI and web products",
+  "location": "Lahore, Pakistan",
+  "about": [
+    {
+      "message": "Building PriceLert, my startup for price-drop alerts",
+      "date": "today"
+    },
+    {
+      "message": "Pitched PriceLert to judges at IdeaZ Expo 3.0, UOL",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped Aegis-Eye: YOLO11 crash detection with live alerts",
+      "date": "last month"
+    },
+    {
+      "message": "Started as a software intern at Spantik Capital",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "HTML",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS",
+      "icon": "css"
+    },
+    {
+      "name": "PHP",
+      "icon": "php"
+    },
+    {
+      "name": "Flask",
+      "icon": "flask"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "OpenCV",
+      "icon": "opencv"
+    },
+    {
+      "name": "YOLO",
+      "icon": "ultralytics"
+    },
+    {
+      "name": "Twilio",
+      "icon": "twilio"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github"
+    },
+    {
+      "name": "Vercel",
+      "icon": "vercel"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Aegis-Eye",
+      "url": "https://github.com/AbuBakar2006/Aegis-Eye",
+      "description": "Final year project: real-time road accident detection on CCTV with YOLO11, severity scoring, a 10-second blackbox and Twilio SMS alerts.",
+      "language": "Python",
+      "tags": [
+        "yolo11",
+        "opencv",
+        "fastapi"
+      ]
+    },
+    {
+      "name": "N.E.S.T",
+      "url": "https://github.com/AbuBakar2006/N.E.S.T--News-Embedded-Stock-Tracker",
+      "description": "News-Embedded Stock Tracker: tests whether FinBERT news sentiment improves next-day stock-direction prediction.",
+      "language": "Python",
+      "tags": [
+        "finbert",
+        "scikit-learn",
+        "pandas"
+      ]
+    },
+    {
+      "name": "PriceLert",
+      "url": "https://abubakar2006.github.io/PriceLert/",
+      "description": "Privacy-first price-drop tracker with price history sparklines, target-price alerts and no sign-up.",
+      "language": "TypeScript",
+      "tags": [
+        "react",
+        "vite",
+        "startup"
+      ]
+    },
+    {
+      "name": "Nocturne",
+      "url": "https://github.com/AbuBakar2006/Nocturne-Website",
+      "description": "Streetwear e-commerce store with search, reviews, cart, checkout and an admin dashboard.",
+      "language": "PHP",
+      "tags": [
+        "mysql",
+        "e-commerce"
+      ]
+    },
+    {
+      "name": "PowerPay",
+      "url": "https://power-pay-data-base.vercel.app/",
+      "description": "Utility billing system on a normalized MySQL schema, with admin and consumer portals and tiered pricing.",
+      "language": "Python",
+      "tags": [
+        "flask",
+        "mysql"
+      ]
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/AbuBakar2006",
+      "description": "Personal site with 13 switchable themes and an in-browser terminal, shipped with Docker and GitHub Actions.",
+      "language": "TypeScript",
+      "tags": [
+        "react",
+        "docker",
+        "ci-cd"
+      ]
+    },
+    {
+      "name": "MiniOS",
+      "url": "https://github.com/UsmanJawad0904/Mini-Operating-System",
+      "description": "Operating system simulator: processes, Unix-like signals, virtual memory with FIFO/LRU paging, and IPC.",
+      "language": "Python",
+      "tags": [
+        "os",
+        "team project"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "LeetCode",
+      "url": "https://leetcode.com/u/FakeRevolutionary",
+      "icon": "leetcode"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/AbuBakar2006",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/muhammad-abu-bakar-asif",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:mabubakarasif2006@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "bg": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "sub": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "sub": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}

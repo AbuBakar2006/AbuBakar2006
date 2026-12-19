@@ -1,0 +1,51 @@
+# Redraws the profile cards and README.md, then commits them if anything changed.
+# Runs: every day, by hand (Actions tab > Profile cards > Run workflow), and when you push
+# changes in profile/ (but not in profile/cards/, so its own commits don't trigger it).
+name: Profile cards
+
+on:
+  schedule:
+    - cron: '17 3 * * *' # every day at 03:17 UTC (08:17 in Lahore)
+  workflow_dispatch: # by hand
+  push:
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+
+# Lets the built-in GITHUB_TOKEN push the commit
+permissions:
+  contents: write
+
+# Never run two at once (they would both try to push)
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      # Install the exact versions from package-lock.json
+      - run: npm ci
+      # Read your GitHub data into profile/data/github.json
+      - run: node profile/fetch.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # Draw every card and write README.md
+      - run: node profile/render.mjs
+      - name: Commit if anything changed
+        run: |
+          git add -A profile/cards README.md profile/preview.html
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile cards"
+          git push

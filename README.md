@@ -1,87 +1,26 @@
-<!-- Each section is an SVG in three sizes. GitHub shows the phone, tablet or desktop file depending on screen width. -->
-
+<!-- Made by profile/render.mjs. Edit profile/config.json, not this file. -->
 <p align="center">
-  <picture>
-    <source media="(max-width: 767px)" srcset="assets/hero-phone.svg">
-    <source media="(max-width: 1279px)" srcset="assets/hero-tablet.svg">
-    <img src="assets/hero-desktop.svg" width="100%" alt="Muhammad Abu Bakar, software developer: web apps, computer vision and systems.">
-  </picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="MUHAMMAD ABU BAKAR: Software Developer building AI and web products, Lahore, Pakistan"></picture>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: Building PriceLert, my startup for price-drop alerts (today); Pitched PriceLert to judges at IdeaZ Expo 3.0, UOL (this week); Shipped Aegis-Eye: YOLO11 crash detection with live alerts (last month); Started as a software intern at Spantik Capital (2024)"></picture>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: Python, C++, JavaScript, TypeScript, React, HTML, CSS, PHP, Flask, MySQL, OpenCV, YOLO, Twilio, Git, GitHub, Vercel"></picture>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats (sample data): 420 commits, 12 prs, 5 issues, 18 stars, 40 repos"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Top languages (sample data): Python 46%, JavaScript 22%, PHP 14%, C++ 10%, Other 8%"></picture>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="930 contributions in the past year (sample data). Current streak 1 days, longest streak 30 days (Jun 29, 2026 - Jul 28, 2026)."></picture>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
+<br>
+<a href="https://github.com/AbuBakar2006/Aegis-Eye"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Aegis-Eye: Final year project: real-time road accident detection on CCTV with YOLO11, severity scoring, a 10-second blackbox and Twilio SMS alerts. (Python)"></picture></a> <a href="https://github.com/AbuBakar2006/N.E.S.T--News-Embedded-Stock-Tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="N.E.S.T: News-Embedded Stock Tracker: tests whether FinBERT news sentiment improves next-day stock-direction prediction. (Python)"></picture></a>
+<br>
+<a href="https://abubakar2006.github.io/PriceLert/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="PriceLert: Privacy-first price-drop tracker with price history sparklines, target-price alerts and no sign-up. (TypeScript)"></picture></a> <a href="https://github.com/AbuBakar2006/Nocturne-Website"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Nocturne: Streetwear e-commerce store with search, reviews, cart, checkout and an admin dashboard. (PHP)"></picture></a>
+<br>
+<a href="https://power-pay-data-base.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg"><img src="profile/cards/project-5-light.svg" width="49%" alt="PowerPay: Utility billing system on a normalized MySQL schema, with admin and consumer portals and tiered pricing. (Python)"></picture></a> <a href="https://github.com/AbuBakar2006"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-6-dark.svg"><img src="profile/cards/project-6-light.svg" width="49%" alt="Portfolio: Personal site with 13 switchable themes and an in-browser terminal, shipped with Docker and GitHub Actions. (TypeScript)"></picture></a>
+<br>
+<a href="https://github.com/UsmanJawad0904/Mini-Operating-System"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-7-dark.svg"><img src="profile/cards/project-7-light.svg" width="49%" alt="MiniOS: Operating system simulator: processes, Unix-like signals, virtual memory with FIFO/LRU paging, and IPC. (Python)"></picture></a>
+<br>
+<a href="https://leetcode.com/u/FakeRevolutionary"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-leetcode-dark.svg"><img src="profile/cards/link-leetcode-light.svg" width="23%" alt="LeetCode"></picture></a> <a href="https://github.com/AbuBakar2006"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a> <a href="https://www.linkedin.com/in/muhammad-abu-bakar-asif"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a> <a href="mailto:mabubakarasif2006@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" width="23%" alt="Email"></picture></a>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: Everything up-to-date"></picture>
 </p>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 767px)" srcset="assets/about-phone.svg">
-    <source media="(max-width: 1279px)" srcset="assets/about-tablet.svg">
-    <img src="assets/about-desktop.svg" width="100%" alt="About me: a software developer from Lahore, Pakistan who builds things end to end, from the interface to the backend, database and computer vision models.">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/AbuBakar2006?tab=repositories">
-  <picture>
-    <source media="(max-width: 767px)" srcset="assets/projects-phone.svg">
-    <source media="(max-width: 1279px)" srcset="assets/projects-tablet.svg">
-    <img src="assets/projects-desktop.svg" width="100%" alt="Selected work: PriceLert, a privacy-first price-drop tracker in React; PowerPay, a utility billing system in Flask and MySQL; Nocturne, a full-stack PHP clothing store.">
-  </picture>
-  </a>
-</p>
-
-<p align="center"><sub><a href="https://abubakar2006.github.io/PriceLert/">PriceLert</a> · <a href="https://power-pay-data-base.vercel.app">PowerPay</a> · <a href="https://github.com/AbuBakar2006/Nocturne-Website">Nocturne</a></sub></p>
-
-<p align="center">
-  <a href="https://github.com/AbuBakar2006/Aegis-Eye">
-  <picture>
-    <source media="(max-width: 767px)" srcset="assets/aegiseye-phone.svg">
-    <source media="(max-width: 1279px)" srcset="assets/aegiseye-tablet.svg">
-    <img src="assets/aegiseye-desktop.svg" width="100%" alt="AegisEye, my final year project: real-time road accident detection from live CCTV with YOLO11, severity scoring, a 10-second blackbox clip and automatic alerts. 98.2% mAP50 on accidents, 95.8% on vehicles, 8 vehicle classes.">
-  </picture>
-  </a>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 767px)" srcset="assets/stack-phone.svg">
-    <source media="(max-width: 1279px)" srcset="assets/stack-tablet.svg">
-    <img src="assets/stack-desktop.svg" width="100%" alt="Toolkit: React, TypeScript, JavaScript, Python, C++, PHP, FastAPI, Flask, MySQL, YOLO11, OpenCV, Docker, GitHub Actions and Git.">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-abu-bakar-asif">
-  <picture>
-    <source media="(max-width: 767px)" srcset="assets/experience-phone.svg">
-    <source media="(max-width: 1279px)" srcset="assets/experience-tablet.svg">
-    <img src="assets/experience-desktop.svg" width="100%" alt="Experience: Junior Software Developer at Spantik Capital, Oct 2023 to Aug 2025. BS Computer Science at the University of Lahore, 2023 to present, CGPA 3.88, Dean's Honor List 2023 and 2024. Coursera certificates from Meta and IBM.">
-  </picture>
-  </a>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 767px)" srcset="assets/more-phone.svg">
-    <source media="(max-width: 1279px)" srcset="assets/more-tablet.svg">
-    <img src="assets/more-desktop.svg" width="100%" alt="More projects: MiniOS, an operating system simulator in Python; a lexical analyzer in C++; a game bot built with OpenCV; data structures and algorithms in C++.">
-  </picture>
-</p>
-
-<p align="center"><sub><a href="https://github.com/UsmanJawad0904/Mini-Operating-System">MiniOS</a> · <a href="https://github.com/AbuBakar2006/Lexical-Analyzer">Lexical Analyzer</a> · <a href="https://github.com/AbuBakar2006/Game-Bot">Game Bot</a> · <a href="https://github.com/AbuBakar2006/Data-Structures-And-Algorithm">DSA in C++</a></sub></p>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 767px)" srcset="assets/contact-phone.svg">
-    <source media="(max-width: 1279px)" srcset="assets/contact-tablet.svg">
-    <img src="assets/contact-desktop.svg" width="100%" alt="Contact: open to software engineering roles. Find me on the profiles below.">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-abu-bakar-asif"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"></a>
-  <a href="https://github.com/AbuBakar2006"><img src="assets/btn-github.svg" height="48" alt="GitHub"></a>
-  <!-- LeetCode: replace YOUR_USERNAME, then remove these comment marks:
-  <a href="https://leetcode.com/u/YOUR_USERNAME/"><img src="assets/btn-leetcode.svg" height="48" alt="LeetCode"></a>
-  -->
-  <a href="https://www.hackerrank.com/profile/AbuBakar2006"><img src="assets/btn-hackerrank.svg" height="48" alt="HackerRank"></a>
-  <a href="mailto:mabubakarasif2006@gmail.com"><img src="assets/btn-email.svg" height="48" alt="Email"></a>
-</p>
-
-<p align="center"><sub>© 2026 Muhammad Abu Bakar · Artwork and type from the <a href="https://www.framer.com/marketplace/templates/matsuri-kitchen/">Matsuri Kitchen</a> template by Troy Miller.</sub></p>
