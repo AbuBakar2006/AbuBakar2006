@@ -155,17 +155,6 @@
       ]
     },
     {
-      "name": "Portfolio",
-      "url": "https://github.com/AbuBakar2006",
-      "description": "Personal site with 13 switchable themes and an in-browser terminal, shipped with Docker and GitHub Actions.",
-      "language": "TypeScript",
-      "tags": [
-        "react",
-        "docker",
-        "ci-cd"
-      ]
-    },
-    {
       "name": "MiniOS",
       "url": "https://github.com/UsmanJawad0904/Mini-Operating-System",
       "description": "Operating system simulator: processes, Unix-like signals, virtual memory with FIFO/LRU paging, and IPC.",
