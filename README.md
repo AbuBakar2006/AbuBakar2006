@@ -6,9 +6,9 @@
 <br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: Python, C++, JavaScript, TypeScript, React, HTML, CSS, PHP, Flask, MySQL, OpenCV, YOLO, Twilio, Git, GitHub, Vercel"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 354 commits, 161 prs, 0 issues, 18 stars, 19 repos"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Top languages: PHP 22%, Python 22%, Jupyter Notebook 15%, C++ 11%, Other 30%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 344 commits, 163 prs, 0 issues, 18 stars, 19 repos"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Top languages: PHP 21%, Python 21%, Jupyter Notebook 14%, TypeScript 10%, Other 34%"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="681 contributions in the past year. Current streak 2 days, longest streak 5 days (Jul 7, 2026 - Jul 11, 2026)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="663 contributions in the past year. Current streak 2 days, longest streak 5 days (Jul 7, 2026 - Jul 11, 2026)."></picture>
 <br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
 <br>
